@@ -1,0 +1,8 @@
+.DS_Store
+**/.DS_Store
+._*
+**/._*
+.claude/
+
+# Originals stay local, out of the published site.
+source/
